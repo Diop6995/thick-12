@@ -1,0 +1,20 @@
+/* Animation des cartes */
+.card {
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 25px rgba(0, 0, 0, 0.15);
+}
+
+/* Animation des icônes */
+.card i {
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.card:hover i {
+    transform: scale(1.2);
+    color: #198754; /* Vert Bootstrap */
+}
